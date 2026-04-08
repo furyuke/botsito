@@ -30,4 +30,4 @@ async def carton(ctx):
     await ctx.send(random.choice(videos))
 
 
-bot.run('')
+bot.run('token here')
