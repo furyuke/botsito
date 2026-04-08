@@ -30,4 +30,4 @@ async def carton(ctx):
     await ctx.send(random.choice(videos))
 
 
-bot.run('MTQ4Mzk1NTU3MDk3NjQ5MzYyOA.Gj38W5.s440XNWyMVW4bYiNYATR31KASJMUExeJg7gEWw')
+bot.run('')
